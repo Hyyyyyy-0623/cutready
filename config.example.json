@@ -1,0 +1,14 @@
+{
+  "base_url": "https://your-provider.example/v1",
+  "model": "your-vision-model",
+  "api_key_env": "CUTREADY_AI_API_KEY",
+  "template": "{project}_{date}_{scene}-{subject}-{action}_{shot}-{angle}-{movement}_{seq}",
+  "language": "zh",
+  "min_confidence": 0.6,
+  "date_mode": "auto",
+  "sort": "name",
+  "recursive": true,
+  "sample_count": 9,
+  "request_timeout": 180,
+  "max_retries": 3
+}
